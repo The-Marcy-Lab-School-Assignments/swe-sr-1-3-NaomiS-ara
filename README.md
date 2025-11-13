@@ -24,4 +24,6 @@ Explain the difference between the methods and explain when you would choose one
 
 ### Response
 
-Add your response here...
+
+Instance methods operate on data that belongs to a specific object instance. They are used when behavior depends on the instance’s unique state. For example, a withdraw() method in a BankAccount class affects only that account’s balance.
+Static methods, on the other hand, belong to the class itself, not to any individual object. They’re used for functionality shared across all instances, such as calculations or tracking totals. For example, BankAccount.getTotalHoldings() returns the sum of all balances across every account, making it a good use case for a static method.
